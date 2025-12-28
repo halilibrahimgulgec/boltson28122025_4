@@ -1,0 +1,54 @@
+==============================================
+GITHUB'A PUSH KOMUTLARI (Sırayla Çalıştır)
+==============================================
+
+1️⃣ ÖNCE GITHUB'DA REPO OLUŞTUR:
+   https://github.com/new
+   - Repo adı: kargo-takip-app
+   - Public/Private seç
+   - README, .gitignore EKLEME!
+   - Create repository
+
+2️⃣ SONRA BU KOMUTLARI ÇALIŞTIR:
+
+git init
+git add .
+git commit -m "feat: Railway deployment hazır + Excel yükleme düzeltildi"
+git branch -M main
+
+⚠️ SONRA BU KOMUTTA KENDI REPO ADRESİNİ YAZ:
+
+git remote add origin https://github.com/KULLANICI_ADIN/kargo-takip-app.git
+git push -u origin main
+
+==============================================
+ÖRNEK (KULLANICI ADI: ahmet):
+==============================================
+
+git remote add origin https://github.com/ahmet/kargo-takip-app.git
+git push -u origin main
+
+==============================================
+PUSH YAPARKEN SORULACAK:
+==============================================
+
+Username: [GitHub kullanıcı adın]
+Password: [Personal Access Token - şifren DEĞİL!]
+
+🔑 Token Alma:
+   https://github.com/settings/tokens
+   → Generate new token (classic)
+   → "repo" seç
+   → Token'ı kopyala
+
+==============================================
+SONRADAN DEĞİŞİKLİK YAPINCA:
+==============================================
+
+git add .
+git commit -m "fix: Düzeltmeler"
+git push
+
+==============================================
+
+Railway otomatik deploy edecek! 🚀
