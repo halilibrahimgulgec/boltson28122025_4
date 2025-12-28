@@ -199,3 +199,4 @@ Bu proje kargo şirketi için özel olarak geliştirilmiştir.
 
 **Son Güncelleme:** 02 Aralık 2025
 **Versiyon:** 3.0 (Supabase + Route Fix)
+"# boltson28122025_4" 
